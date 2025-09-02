@@ -58,7 +58,7 @@ Save the file, then commit and push to GitHub:
       </td>
     </tr>
   </table>
-
+<strong>Note:</strong> Generally, Github Created the CNAME automatically.
     
   </li>
 </ul>
