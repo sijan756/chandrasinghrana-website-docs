@@ -25,3 +25,17 @@ Inside the local directory <strong>chandrasinghrana-site </strong>, I created <m
   </table>
 </li>
 </ul>
+<h4>
+<ul style="list-style-type: square;">
+<li>
+Went to the <strong>Settings</strong> of the Github repository where codes are placed, and navigated to the <strong>Pages</strong> section.
+</li>
+<li>
+ Enabled Source → main branch → /root → Save
+</li>
+  
+</ul>
+
+
+  
+</h4>
