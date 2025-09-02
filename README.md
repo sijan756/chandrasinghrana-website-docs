@@ -58,10 +58,48 @@ Save the file, then commit and push to GitHub:
       </td>
     </tr>
   </table>
-<strong>Note:</strong> Generally, Github Created the CNAME automatically.
+<strong>Note:</strong> Generally, Github creates the CNAME automatically.
     
   </li>
 </ul>
+<h4>Configure DNS (so your domain points to GitHub)</h4>
+<ul style="list-style-type: square;">
+<li>
+Go to domain registrar (or Cloudflare) → DNS settings.
+</li>
+<li>
+  Add CNAME records:
+  <table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse; font-family:Arial, sans-serif;">
+  <caption style="caption-side:top; text-align:left; font-weight:bold; padding-bottom:6px;">
+    DNS records for GitHub Pages
+  </caption>
+  <thead>
+    <tr>
+      <th>Type</th>
+      <th>Name</th>
+      <th>Target</th>
+      <th>Proxy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CNAME</td>
+      <td>@</td>
+      <td>YOUR-USERNAME.github.io</td>
+      <td>DNS Only</td>
+    </tr>
+    <tr>
+      <td>CNAME</td>
+      <td>www</td>
+      <td>YOUR-USERNAME.github.io</td>
+      <td>DNS Only</td>
+    </tr>
+  </tbody>
+</table>
 
+</li>
+
+  
+</ul>
   
 
