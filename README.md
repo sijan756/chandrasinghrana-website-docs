@@ -33,7 +33,8 @@ Went to the <strong>Settings</strong> of the Github repository where codes are p
 <li>
  Enabled Source → main branch → /root → Save
 </li>
-
+<li>In the <strong>Custom domain</strong> section, added my domain <strong>chandrasinghrana.com.np</strong>
+</li>
 </ul>
 
 
