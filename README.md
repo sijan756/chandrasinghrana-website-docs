@@ -36,7 +36,32 @@ Went to the <strong>Settings</strong> of the Github repository where codes are p
 <li>In the <strong>Custom domain</strong> section, added my domain <strong>chandrasinghrana.com.np</strong>
 </li>
 </ul>
+<h4>Tell GitHub about your custom domain</h4>
+<ul style="list-style-type: square;">
+<li>
+   Created a file named <strong>CNAME </strong> in the root of local project directoroy (same folder as <mark>index.html</mark>). 
+  </li>
+  <li>
+Inside the CNAME file, write exactly one line: <mark>chandrasinghrana.com.np</mark>
+  </li>
+  <li>
+Save the file, then commit and push to GitHub:
+ <table border="1" style="margin-top: 10px; border-collapse: collapse;">
+    <tr>
+      <td>
+        <mark>git init</mark><br>
+        <mark>git add . CNAME</mark><br>
+        <mark>git commit -m "Add portfolio website"</mark><br>
+        <mark>git remote add origin https://github.com/my-github-username/repo-name</mark><br>
+        <mark>git branch -M main</mark><br>
+        <mark>git push -u origin main</mark>
+      </td>
+    </tr>
+  </table>
 
+    
+  </li>
+</ul>
 
   
 
