@@ -9,4 +9,19 @@ Then, in the local machine (in the Powshell- WSL), created a local directory <st
   <li>
 Inside the local directory <strong>chandrasinghrana-site </strong>, I created <mark>index.html</mark> file and a <mark>favicon.ico</mark> image.
   </li>
+<li>
+  The <mark>index.html</mark> file and a <mark>favicon.ico</mark> image were pushed into the GitHub repo with the following commands:
+  <table border="1" style="margin-top: 10px; border-collapse: collapse;">
+    <tr>
+      <td>
+        <mark>git init</mark><br>
+        <mark>git add .</mark><br>
+        <mark>git commit -m "Add portfolio website"</mark><br>
+        <mark>git remote add origin https://github.com/my-github-username/repo-name</mark><br>
+        <mark>git branch -M main</mark><br>
+        <mark>git push -u origin main</mark>
+      </td>
+    </tr>
+  </table>
+</li>
 </ul>
